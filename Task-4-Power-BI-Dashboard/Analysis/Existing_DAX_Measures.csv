@@ -1,0 +1,16 @@
+Name,Expression
+Total Sales,SUM(Sales[Sales Amount])
+Average Sales,"AVERAGE(Sales[Sales Amount])
+"
+North Region Sales,"
+CALCULATE(
+    SUM(Sales[Sales Amount]),
+    Sales[Region] = ""North""
+)
+"
+Electronics Sales,"
+CALCULATE(
+    SUM(Sales[Sales Amount]),
+    Sales[Category] = ""Electronics""
+)
+"

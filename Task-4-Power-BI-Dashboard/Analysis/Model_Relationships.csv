@@ -1,0 +1,4 @@
+FromTableName,FromColumnName,ToTableName,ToColumnName,IsActive,Cardinality,CrossFilteringBehavior,FromKeyCount,ToKeyCount,RelyOnReferentialIntegrity
+Sales,Customer ID,Customer,Customer ID,1,M:1,Single,83,,0
+Sales,Product ID,Products,Product ID,1,M:1,Single,23,,0
+Sales,Order Date,Date,Date,1,M:1,Single,726,,0
